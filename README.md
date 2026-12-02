@@ -22,7 +22,7 @@ The project uses historical stock market data containing:
 - Volume
 - Company Name
 
-For the LSTM implementation, AAPL historical stock data was selected.
+For the LSTM implementation, AAPL historical stock data was selected..
 
 ## Methodology
 
