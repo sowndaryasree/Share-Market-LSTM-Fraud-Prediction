@@ -1,12 +1,5 @@
 # Share Market Data Analysis and Fraud Prediction Using LSTM Networks
 
-## Team Members
-
-- Samyuktha S — 727624BAM049
-- Marrish Hariharan R — 727624BAM050
-- Jayaguru R — 727624BAM051
-- Sowndarya Sree T — 727624BAM052
-
 ## Project Overview
 
 This mini project analyzes historical stock market data and uses a Long Short-Term Memory (LSTM) neural network to predict stock closing prices. It also identifies potentially suspicious market activity using unusual price movements and trading volume patterns.
