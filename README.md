@@ -2,15 +2,13 @@
 
 ## Project Overview
 
-This mini project analyzes historical stock market data and uses a Long Short-Term Memory (LSTM) neural network to predict stock closing prices. It also identifies potentially suspicious market activity using unusual price movements and trading volume patterns.
+This mini project analyzes historical stock market data and uses a Long Short-Term Memory (LSTM) neural network to predict stock closing prices.
 
 ## Objectives
 
 - Analyze historical stock market data.
 - Preprocess and visualize stock price and trading-volume data.
 - Predict stock closing prices using an LSTM model.
-- Evaluate the LSTM model using MAE, MSE, RMSE, and R².
-- Identify potentially anomalous market activity using price returns and trading volume.
 
 ## Dataset
 
@@ -84,22 +82,3 @@ Return threshold         : 2.87%
 Volume threshold         : 112,841,865
 
 These anomaly flags indicate unusual market behaviour and should not be interpreted as confirmed cases of financial fraud.
-
-## Technologies Used
-
-- Python
-- Google Colab
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- TensorFlow / Keras
-- LSTM
-
-## Project Files
-
-- Share_Market_LSTM_Fraud_Prediction.ipynb — Complete implementation notebook
-
-## Conclusion
-
-The project demonstrates the use of LSTM networks for stock-market time-series prediction and statistical anomaly detection for identifying unusual market activity.
