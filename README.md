@@ -76,7 +76,3 @@ Normal days              : 1,219
 Potential anomaly rate   : 1.61%
 Return threshold         : 2.87%
 Volume threshold         : 112,841,865
-
-Co-authored-by: Jayaguru07 <Jayaguru07@users.noreply.github.com>
-Co-authored-by: SamyukthaS06 <SamyukthaS06@users.noreply.github.com>
-Co-authored-by: marrish50 <marrish50@users.noreply.github.com>
