@@ -61,8 +61,6 @@ MSE       : 10.8840
 RMSE      : 3.2991
 R² Score  : 0.9198
 
-The actual and predicted closing-price curves show that the LSTM model follows the overall trend of the AAPL stock price during the test period.
-
 ## Anomaly Detection
 
 Potentially suspicious market activity was identified using:
@@ -71,8 +69,6 @@ Potentially suspicious market activity was identified using:
 - Volume Change
 - 20-Day Volatility
 
-A 95th-percentile threshold was used for daily return and trading volume. Days exceeding both thresholds were flagged as potential anomalies.
-
 ### Anomaly Detection Results
 
 Potential anomalous days : 20
@@ -80,5 +76,3 @@ Normal days              : 1,219
 Potential anomaly rate   : 1.61%
 Return threshold         : 2.87%
 Volume threshold         : 112,841,865
-
-These anomaly flags indicate unusual market behaviour and should not be interpreted as confirmed cases of financial fraud.
